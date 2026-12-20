@@ -2,6 +2,15 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.1.0a5",
+      "channel": "test",
+      "platform": "macOS",
+      "architecture": "arm64",
+      "artifact": "Fabbit-Test-0.1.0a5-macOS-arm64.dmg",
+      "sha256": "4ed35e99961463ada63589b5fc0f955397d0caa22047e28c965d7d1a31cca489",
+      "url": "https://github.com/rhlshrsth/Fabbit_downloads/releases/download/v0.1.0a5/Fabbit-Test-0.1.0a5-macOS-arm64.dmg"
+    },
+    {
       "version": "0.1.0a4",
       "channel": "test",
       "platform": "macOS",
