@@ -2,6 +2,15 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.1.0a7",
+      "channel": "test",
+      "platform": "Windows",
+      "architecture": "x64",
+      "artifact": "Fabbit-Test-0.1.0a7-Windows-x64-Setup.exe",
+      "sha256": "a18e3343170ca790e1ee97f1a62060f6cb644b276c8853ad2cbcc69ecb25b81b",
+      "url": "https://github.com/rhlshrsth/Fabbit_downloads/releases/download/v0.1.0a7/Fabbit-Test-0.1.0a7-Windows-x64-Setup.exe"
+    },
+    {
       "version": "0.1.0a5",
       "channel": "test",
       "platform": "macOS",
