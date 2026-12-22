@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "tools": {
+    "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-reactive-ion-etcher-790-nitride-left": [
+      {
+        "name": "_CNST_ChamberCLEAN_Light",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": null,
+            "gases": {
+              "O2": 50,
+              "CF4": 25
+            },
+            "pressure_mtorr": 200,
+            "power_w": 200,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": "For etches ≤15 min."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_ChamberCLEAN_Heavy",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": null,
+            "gases": {
+              "O2": 50
+            },
+            "pressure_mtorr": 200,
+            "power_w": 200,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": "For etches >15 min."
+          },
+          {
+            "material_id": null,
+            "gases": {
+              "O2": 50,
+              "CF4": 25
+            },
+            "pressure_mtorr": 200,
+            "power_w": 200,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "CF4": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 28,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch_with Descum",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 40,
+            "power_w": 50,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          },
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "CF4": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 28,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch_Loop",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "O2": 3,
+              "CHF3": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 31,
+            "rate_unit": "nm/loop",
+            "note": "1 min etch and 1 min purge per loop."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch_Loop with Descum",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 40,
+            "power_w": 50,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          },
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "O2": 3,
+              "CHF3": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 31,
+            "rate_unit": "nm/loop",
+            "note": "1 min etch and 1 min purge per loop."
+          }
+        ]
+      }
+    ],
+    "https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-unaxis-790-reactive-ion-etcher-1": [
+      {
+        "name": "_CNST_ChamberCLEAN_Light",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": null,
+            "gases": {
+              "O2": 50,
+              "CF4": 25
+            },
+            "pressure_mtorr": 200,
+            "power_w": 200,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": "For etches ≤15 min."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_ChamberCLEAN_Heavy",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": null,
+            "gases": {
+              "O2": 50
+            },
+            "pressure_mtorr": 200,
+            "power_w": 150,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": "For etches >15 min."
+          },
+          {
+            "material_id": null,
+            "gases": {
+              "O2": 50,
+              "CF4": 25
+            },
+            "pressure_mtorr": 200,
+            "power_w": 150,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "CF4": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 33,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch_with Descum",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 40,
+            "power_w": 50,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          },
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "CF4": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 33,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch_Loop",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "O2": 3,
+              "CHF3": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 30,
+            "rate_unit": "nm/loop",
+            "note": "1 min etch and 1 min purge per loop."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiNx_Etch_Loop with Descum",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 40,
+            "power_w": 50,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          },
+          {
+            "material_id": "fabbit.material.silicon-nitride",
+            "gases": {
+              "O2": 3,
+              "CHF3": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 30,
+            "rate_unit": "nm/loop",
+            "note": "1 min etch and 1 min purge per loop."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_PR_Descum",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 40,
+            "power_w": 50,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": "15 s for e-beam resist. 1 min for optical resist."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_PR_Descum_High Pressure",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 20
+            },
+            "pressure_mtorr": 550,
+            "power_w": 150,
+            "etch_rate": 50,
+            "rate_unit": "nm/min",
+            "note": "Maximum etch time 10 min."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_PR Etch",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 15
+            },
+            "pressure_mtorr": 5,
+            "power_w": 100,
+            "etch_rate": 65,
+            "rate_unit": "nm/min",
+            "note": "Maximum etch time 10 min."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_PR Etch_200W",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 30,
+            "power_w": 200,
+            "etch_rate": 200,
+            "rate_unit": "nm/min",
+            "note": "Maximum etch time 10 min."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_PR_Etch_High Pressure",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 40
+            },
+            "pressure_mtorr": 550,
+            "power_w": 250,
+            "etch_rate": 200,
+            "rate_unit": "nm/min",
+            "note": "Maximum etch time 10 min."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_Si_ASML_Marks",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon",
+            "gases": {
+              "CF4": 30
+            },
+            "pressure_mtorr": 15,
+            "power_w": 150,
+            "etch_rate": 18.3,
+            "rate_unit": "nm/min",
+            "note": "ASML marks were etched for 7 min using mir701. See the ASML stepper SOP."
+          }
+        ]
+      },
+      {
+        "name": "_CNST_Si Etch",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon",
+            "gases": {
+              "CF4": 24,
+              "SF6": 6
+            },
+            "pressure_mtorr": 8,
+            "power_w": 200,
+            "etch_rate": 55,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_Si_Etch_Iso",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon",
+            "gases": {
+              "SF6": 65
+            },
+            "pressure_mtorr": 125,
+            "power_w": 100,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiGe_Etch",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silicon-germanium",
+            "gases": {
+              "CF4": 28.8,
+              "SF6": 7.2
+            },
+            "pressure_mtorr": 5,
+            "power_w": 75,
+            "etch_rate": 126,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiO2 Etch",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.silica",
+            "gases": {
+              "O2": 5,
+              "CHF3": 45
+            },
+            "pressure_mtorr": 50,
+            "power_w": 200,
+            "etch_rate": 30,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "name": "_CNST_SiO2 Etch with Descum",
+        "source": "NIST CNST NanoFab SOP · Appendix A · version 2025.0430",
+        "stages": [
+          {
+            "material_id": "fabbit.material.photoresist",
+            "gases": {
+              "O2": 30
+            },
+            "pressure_mtorr": 40,
+            "power_w": 50,
+            "etch_rate": null,
+            "rate_unit": null,
+            "note": ""
+          },
+          {
+            "material_id": "fabbit.material.silica",
+            "gases": {
+              "O2": 5,
+              "CHF3": 45
+            },
+            "pressure_mtorr": 50,
+            "power_w": 200,
+            "etch_rate": 30,
+            "rate_unit": "nm/min",
+            "note": ""
+          }
+        ]
+      }
+    ]
+  }
+}
